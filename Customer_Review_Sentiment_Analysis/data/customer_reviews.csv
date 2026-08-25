@@ -1,0 +1,31 @@
+review,sentiment,clean_review
+The product quality is excellent.,Positive,the product quality is excellent
+I loved the service and delivery was fast.,Positive,i loved the service and delivery was fast
+Amazing product and great customer service.,Positive,amazing product and great customer service
+The product works perfectly.,Positive,the product works perfectly
+I am very happy with my purchase.,Positive,i am very happy with my purchase
+Excellent quality and fast delivery.,Positive,excellent quality and fast delivery
+The customer support was very helpful.,Positive,the customer support was very helpful
+This is one of the best products I have bought.,Positive,this is one of the best products i have bought
+The product exceeded my expectations.,Positive,the product exceeded my expectations
+Fantastic service and excellent product.,Positive,fantastic service and excellent product
+The product stopped working after two days.,Negative,the product stopped working after two days
+Very poor customer support.,Negative,very poor customer support
+The product quality is terrible.,Negative,the product quality is terrible
+I am extremely disappointed with this purchase.,Negative,i am extremely disappointed with this purchase
+The delivery was very late.,Negative,the delivery was very late
+The product arrived damaged.,Negative,the product arrived damaged
+Worst customer service experience.,Negative,worst customer service experience
+The product does not work properly.,Negative,the product does not work properly
+I regret buying this product.,Negative,i regret buying this product
+Very bad quality and terrible service.,Negative,very bad quality and terrible service
+The package arrived yesterday.,Neutral,the package arrived yesterday
+The product is okay for the price.,Neutral,the product is okay for the price
+The delivery arrived on time.,Neutral,the delivery arrived on time
+The product is available in three colors.,Neutral,the product is available in three colors
+I received the package this morning.,Neutral,i received the package this morning
+The product has basic features.,Neutral,the product has basic features
+The order was delivered today.,Neutral,the order was delivered today
+The product looks similar to the description.,Neutral,the product looks similar to the description
+The package contained the product and manual.,Neutral,the package contained the product and manual
+The product takes two days to arrive.,Neutral,the product takes two days to arrive
